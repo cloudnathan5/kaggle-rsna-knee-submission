@@ -1,0 +1,11 @@
+build/
+.venv/
+__pycache__/
+*.pyc
+.work/
+data/
+*.whl
+*.pt
+*.pth
+*.npz
+*.npy

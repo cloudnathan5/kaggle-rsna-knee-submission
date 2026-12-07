@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="t d" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Leaderboard AUC per submission, Sep 10 to Oct 22 2026</title>
+<desc id="d">Public and private macro AUC of all 48 scored submissions. Public rose from 0.698 to 0.944; private tracked about 0.016 below it. The efficiency entry rv2 scored 0.940 public, 0.922 private.</desc>
+<style>
+.s{fill:#fcfcfb}.tp{fill:#0b0b0b}.ts{fill:#52514e}.tm{fill:#898781}.g{stroke:#e1e0d9}.ax{stroke:#c3c2b7}
+.pub{fill:#2a78d6}.pri{fill:#eb6834}.step{stroke:#2a78d6}.ring{stroke:#fcfcfb}.lead{stroke:#898781}
+@media (prefers-color-scheme: dark){.s{fill:#1a1a19}.tp{fill:#f0efec}.ts{fill:#c3c2b7}.g{stroke:#2c2c2a}.ax{stroke:#383835}.pub{fill:#3987e5}.pri{fill:#d95926}.step{stroke:#3987e5}.ring{stroke:#1a1a19}}
+</style>
+<rect class="s" x="0" y="0" width="920" height="400" rx="8"/>
+<text class="tp" x="56" y="24" font-size="15" font-weight="600">Leaderboard AUC per submission</text>
+<circle class="pub" cx="606" cy="20" r="5"/><text class="ts" x="616" y="24" font-size="12">public</text>
+<circle class="pri" cx="676" cy="20" r="5"/><text class="ts" x="686" y="24" font-size="12">private</text>
+<line class="step" x1="746" y1="20" x2="768" y2="20" stroke-width="2"/><text class="ts" x="774" y="24" font-size="12">best public so far</text>
+<line class="g" x1="56" x2="896" y1="307.0" y2="307.0" stroke-width="1"/>
+<text class="tm" x="48" y="311.0" font-size="11" text-anchor="end">0.70</text>
+<line class="g" x1="56" x2="896" y1="257.9" y2="257.9" stroke-width="1"/>
+<text class="tm" x="48" y="261.9" font-size="11" text-anchor="end">0.75</text>
+<line class="g" x1="56" x2="896" y1="208.9" y2="208.9" stroke-width="1"/>
+<text class="tm" x="48" y="212.9" font-size="11" text-anchor="end">0.80</text>
+<line class="g" x1="56" x2="896" y1="159.9" y2="159.9" stroke-width="1"/>
+<text class="tm" x="48" y="163.9" font-size="11" text-anchor="end">0.85</text>
+<line class="g" x1="56" x2="896" y1="110.8" y2="110.8" stroke-width="1"/>
+<text class="tm" x="48" y="114.8" font-size="11" text-anchor="end">0.90</text>
+<line class="g" x1="56" x2="896" y1="61.8" y2="61.8" stroke-width="1"/>
+<text class="tm" x="48" y="65.8" font-size="11" text-anchor="end">0.95</text>
+<line class="ax" x1="56" x2="896" y1="356" y2="356" stroke-width="1"/>
+<text class="tm" x="74.7" y="374" font-size="11" text-anchor="middle">Sep 10</text>
+<text class="tm" x="205.3" y="374" font-size="11" text-anchor="middle">Sep 17</text>
+<text class="tm" x="336.0" y="374" font-size="11" text-anchor="middle">Sep 24</text>
+<text class="tm" x="466.7" y="374" font-size="11" text-anchor="middle">Oct 1</text>
+<text class="tm" x="597.3" y="374" font-size="11" text-anchor="middle">Oct 8</text>
+<text class="tm" x="728.0" y="374" font-size="11" text-anchor="middle">Oct 15</text>
+<text class="tm" x="858.7" y="374" font-size="11" text-anchor="middle">Oct 22</text>
+<polyline class="step" fill="none" stroke-width="2" stroke-linejoin="round" points="78.7,308.9 78.9,308.9 78.9,252.1 79.4,252.1 79.4,230.5 111.0,230.5 111.0,105.9 122.1,105.9 122.1,105.0 122.1,105.0 122.1,104.0 123.0,104.0 123.0,95.1 127.5,95.1 127.5,94.2 258.4,94.2 258.4,91.2 344.9,91.2 344.9,90.2 344.9,90.2 344.9,89.3 427.9,89.3 427.9,86.3 493.2,86.3 493.2,78.5 559.0,78.5 559.0,77.5 653.3,77.5 653.3,73.6 672.0,73.6 672.0,71.6 871.6,71.6 871.6,68.7 873.6,68.7 873.6,67.7 877.3,67.7"/>
+<circle class="pri ring" stroke-width="2" cx="78.7" cy="332.5" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="78.9" cy="277.5" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="79.4" cy="245.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="80.5" cy="293.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="80.8" cy="246.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="111.0" cy="120.6" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="122.1" cy="121.6" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="122.1" cy="119.7" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="123.0" cy="115.7" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="127.5" cy="112.8" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="234.0" cy="112.8" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="258.4" cy="107.9" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="332.2" cy="105.9" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="344.9" cy="105.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="344.9" cy="104.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="362.2" cy="107.9" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="405.3" cy="105.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="408.8" cy="105.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="416.4" cy="105.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="416.9" cy="105.9" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="427.9" cy="101.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="437.8" cy="101.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="439.2" cy="102.0" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="493.1" cy="100.1" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="493.2" cy="94.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="556.3" cy="94.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="559.0" cy="93.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="588.5" cy="93.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="642.5" cy="91.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="642.9" cy="95.1" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="643.4" cy="96.1" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="644.5" cy="93.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="645.2" cy="95.1" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="653.3" cy="89.3" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="653.3" cy="88.3" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="653.4" cy="94.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="653.4" cy="92.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="653.4" cy="100.1" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="672.0" cy="89.3" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="684.8" cy="90.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="689.8" cy="91.2" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="738.5" cy="108.9" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="738.5" cy="89.3" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="739.0" cy="99.1" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="871.6" cy="84.4" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="871.9" cy="83.4" r="4.5"/>
+<circle class="pri ring" stroke-width="2" cx="873.6" cy="84.4" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="78.7" cy="308.9" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="78.9" cy="252.1" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="79.4" cy="230.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="80.5" cy="275.6" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="80.8" cy="230.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="111.0" cy="105.9" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="122.1" cy="105.0" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="122.1" cy="104.0" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="123.0" cy="95.1" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="127.5" cy="94.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="234.0" cy="95.1" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="258.4" cy="91.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="332.2" cy="91.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="344.9" cy="90.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="344.9" cy="89.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="362.2" cy="92.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="405.3" cy="91.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="408.8" cy="89.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="416.4" cy="89.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="416.9" cy="91.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="427.9" cy="86.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="437.8" cy="87.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="439.2" cy="88.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="493.1" cy="86.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="493.2" cy="78.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="556.3" cy="78.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="559.0" cy="77.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="588.5" cy="83.4" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="642.5" cy="77.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="642.9" cy="82.4" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="643.4" cy="81.4" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="644.5" cy="83.4" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="645.2" cy="79.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="653.3" cy="73.6" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="653.3" cy="73.6" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="653.4" cy="78.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="653.4" cy="78.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="653.4" cy="88.3" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="672.0" cy="71.6" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="684.8" cy="73.6" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="689.8" cy="75.5" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="738.5" cy="92.2" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="738.5" cy="72.6" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="739.0" cy="84.4" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="871.6" cy="68.7" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="871.9" cy="68.7" r="4.5"/>
+<circle class="pub ring" stroke-width="2" cx="873.6" cy="67.7" r="4.5"/>
+<text class="ts" x="90.7" y="312.9" font-size="12" text-anchor="start">pure weightless net 0.698</text>
+<line class="lead" x1="79.4" y1="224.5" x2="87.4" y2="208.5" stroke-width="1"/>
+<text class="ts" x="87.4" y="204.5" font-size="12" text-anchor="start">frozen features + WNN head 0.778</text>
+<line class="lead" x1="111.0" y1="111.9" x2="127.0" y2="137.9" stroke-width="1"/>
+<text class="ts" x="127.0" y="149.9" font-size="12" text-anchor="start">fine-tuned backbones 0.905</text>
+<line class="lead" x1="258.4" y1="85.2" x2="258.4" y2="67.2" stroke-width="1"/>
+<text class="ts" x="258.4" y="63.2" font-size="12" text-anchor="middle">all data, dual head 0.920</text>
+<line class="lead" x1="493.2" y1="84.5" x2="483.2" y2="112.5" stroke-width="1"/>
+<text class="ts" x="483.2" y="124.5" font-size="12" text-anchor="middle">arch-diverse students 0.933</text>
+<line class="lead" x1="672.0" y1="65.6" x2="664.0" y2="41.6" stroke-width="1"/>
+<text class="ts" x="664.0" y="37.6" font-size="12" text-anchor="end">rv2: CoAtNet-2, efficiency entry, 0.940 / 0.922</text>
+<line class="lead" x1="873.6" y1="61.7" x2="869.6" y2="51.7" stroke-width="1"/>
+<text class="ts" x="869.6" y="47.7" font-size="12" text-anchor="end">ensembles 0.944</text>
+<text class="tm" x="896" y="392" font-size="11" text-anchor="end">48 scored submissions · private revealed after the Oct 22 deadline</text>
+</svg>

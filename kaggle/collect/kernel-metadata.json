@@ -1,0 +1,15 @@
+{
+  "id": "ohioboy/rsna-knee-cache-collect",
+  "title": "rsna-knee-cache-collect",
+  "code_file": "collect.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": ["ohioboy/rsna-knee-cache-shard-0", "ohioboy/rsna-knee-cache-shard-1", "ohioboy/rsna-knee-cache-shard-2"],
+  "model_sources": []
+}
