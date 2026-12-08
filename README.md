@@ -11,6 +11,18 @@ ensemble; 0.944 public with `ensac`).
 
 ![public LB over time](docs/lb_progress.svg)
 
+## Public Kaggle notebooks & model weights
+
+Both final selected Kaggle submissions and their model-weight / wheel datasets are published on Kaggle:
+
+- **Efficiency Track submission (`rv2`, #82 / 6,213 — 0.940 pub / 0.92219 priv @ 478 s):**
+  - Notebook: [`ohioboy/rsna-knee-multi-submit-rv2`](https://www.kaggle.com/code/ohioboy/rsna-knee-multi-submit-rv2)
+  - Model weights: [`ohioboy/rsna-knee-rv2`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rv2)
+  - Offline DICOM codec wheels: [`ohioboy/rsna-knee-wheels`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-wheels)
+- **Raw-score ensemble submission (`ensac`, 9 CoAtNet-2 members — 0.944 pub / 0.927 priv):**
+  - Notebook: [`ohioboy/rsna-knee-multi-submit-ensac`](https://www.kaggle.com/code/ohioboy/rsna-knee-multi-submit-ensac)
+  - Additional model weights: [`rc2`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rc2), [`rc5`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rc5), [`rv3`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rv3), [`rv4`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rv4), [`rf1`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rf1), [`rf2`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rf2), [`rf3`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rf3), [`rh1`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-rh1)
+
 ## Repository layout
 
 | Path | What it is |
@@ -31,7 +43,7 @@ ensemble; 0.944 public with `ensac`).
 | [`kaggle/infer/`](kaggle/infer) | Submission notebooks (`infer_multi.py` final multi-GPU/CoAtNet/CNN runner, vendored `fastread_pub.py`, plus earlier `infer.py`, `infer_feat.py`, `infer_ens.py`) |
 | [`relabel/`](relabel) | Radiology-report LLM relabelling criteria ([`CRITERIA.md`](relabel/CRITERIA.md)) and scripts (`glm_label.py`, `score_labeler.py`, `build_full_hybrid.py`, `check_full.py`) |
 | [`cluster/`](cluster) | Slurm batch scripts and environment lockfile used on a local GPU cluster |
-| [`kaggle-history/`](kaggle-history) | Post-competition Kaggle CLI exports: submissions, kernels, datasets, and top-100 private efficiency LB |
+| [`kaggle-history/`](kaggle-history) | Post-competition Kaggle CLI exports: all 51 submissions and top-100 private efficiency LB |
 
 ## Approach in brief
 
@@ -62,14 +74,15 @@ Competition data, label tables, model weights, and binary wheels are intentional
   - Early/hybrid experiments used the CC0 public report-derived tables by **stevenleehans** (v4) and **pilkwang** (v2),
     combined via `scripts/eval_labels.py`, plus LLM relabelling via `relabel/` + `scripts/qwen_label.py`.
   - Final CoAtNet-2 entries (`rc2`, `rv2`, `rv4`, `rf*`) used the public `labels_v1_blend` table by **nartaa**.
-- **Offline DICOM codec wheels (for no-internet Kaggle submissions):** Kaggle's notebook image does not preinstall
-  JPEG-Lossless / JPEG2000 decoders. Download the `manylinux` wheels for your Kaggle Python version (3.12 or 3.13) and
-  upload them as a Kaggle dataset (`rsna-knee-wheels`):
+- **Offline DICOM codec wheels (for no-internet Kaggle submissions):** Published on Kaggle as
+  [`ohioboy/rsna-knee-wheels`](https://www.kaggle.com/datasets/ohioboy/rsna-knee-wheels), or download directly for your
+  Kaggle Python version (3.12 or 3.13):
   ```bash
   pip download --only-binary=:all: --platform manylinux2014_x86_64 --python-version 312 \
       pylibjpeg pylibjpeg-libjpeg pylibjpeg-openjpeg python-gdcm -d data/wheels
   ```
-- **Model weights & caches:** Precomputed caches (31–104 GB) and packaged weights are stored separately and not checked in.
+- **Model weights & caches:** Trained weights for the final submissions are published as Kaggle datasets (linked above).
+  Precomputed training caches (31–104 GB, derived from competition DICOMs) remain private per RSNA competition rules.
 
 ## Reproducing the final efficiency entry (`rv2`)
 
